@@ -192,3 +192,6 @@ requirements/
 repo_embeddings/
 backups/
 logs/
+paper/
+data/repositories_enriched_new.json
+data/RepoSnipyData.jsonl
